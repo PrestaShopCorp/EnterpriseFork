@@ -27,7 +27,7 @@ if (!$products_accesses['edit'] && !$cms_accesses['edit']) {
 // In this configuration the folder tree is
 // root
 //    |- source <- upload folder
-//    |- thumbs <- thumbnail folder [must have write permission (755)]
+//    |- thumbs <- thumbnail folder [must have write permission (775)]
 //    |- filemanager
 //    |- js
 //    |   |- tinymce

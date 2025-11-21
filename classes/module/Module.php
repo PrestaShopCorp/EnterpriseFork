@@ -3050,7 +3050,7 @@ abstract class ModuleCore implements ModuleInterface
         $fs = new SfFileSystem();
 
         // Create directory (in recursive mode)
-        $fs->mkdir($directoryPath, FileSystem::DEFAULT_MODE_FOLDER);
+        $fs->mkdir($directoryPath);
 
         // Copy index.php to each directory
         $splDir = new SplFileInfo($directoryPath . DIRECTORY_SEPARATOR . 'index.php');

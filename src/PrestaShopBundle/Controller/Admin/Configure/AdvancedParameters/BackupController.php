@@ -202,7 +202,7 @@ class BackupController extends FrameworkBundleAdminController
             $this->addFlash(
                 'error',
                 $this->trans(
-                    'The "Backups" directory located in the admin directory must be writable (CHMOD 755 / 777).',
+                    'The "Backups" directory located in the admin directory must be writable (CHMOD 775 / 777).',
                     'Admin.Advparameters.Notification'
                 )
             );

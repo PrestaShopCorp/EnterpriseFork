@@ -33,12 +33,7 @@ class FileSystem
     /**
      * Default mode for directories
      */
-    public const DEFAULT_MODE_FOLDER = 0755;
-
-    /**
-     * Default mode for files
-     */
-    public const DEFAULT_MODE_FILE = 0644;
+    public const DEFAULT_MODE_FOLDER = 0775;
 
     /**
      * Replaces directory separators with the system's native one

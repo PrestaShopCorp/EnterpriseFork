@@ -686,7 +686,7 @@ class AdminImportControllerCore extends AdminController
         }
 
         if (!is_writable(AdminImportController::getPath())) {
-            $this->displayWarning($this->trans('The import directory must be writable (CHMOD 755 / 777).', [], 'Admin.Advparameters.Notification'));
+            $this->displayWarning($this->trans('The import directory must be writable (CHMOD 775 / 777).', [], 'Admin.Advparameters.Notification'));
         }
 
         $files_to_import = scandir(AdminImportController::getPath(), SCANDIR_SORT_NONE);

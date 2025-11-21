@@ -513,8 +513,8 @@
         <note>Line: 685</note>
       </trans-unit>
       <trans-unit id="c775530fad852632f78395a11820ba23">
-        <source>The import directory must be writable (CHMOD 755 / 777).</source>
-        <target>The import directory must be writable (CHMOD 755 / 777).</target>
+        <source>The import directory must be writable (CHMOD 775 / 777).</source>
+        <target>The import directory must be writable (CHMOD 775 / 777).</target>
         <note>Line: 689</note>
       </trans-unit>
       <trans-unit id="197f1953efd11637a634a7f9b269eac3">
@@ -954,8 +954,8 @@
         <note>Line: 195</note>
       </trans-unit>
       <trans-unit id="2c7338ad06a6bb0747b0d432c33464ce">
-        <source>The "Backups" directory located in the admin directory must be writable (CHMOD 755 / 777).</source>
-        <target>The "Backups" directory located in the admin directory must be writable (CHMOD 755 / 777).</target>
+        <source>The "Backups" directory located in the admin directory must be writable (CHMOD 775 / 777).</source>
+        <target>The "Backups" directory located in the admin directory must be writable (CHMOD 775 / 777).</target>
         <note>Line: 205</note>
       </trans-unit>
       <trans-unit id="fe7ff4ed0a66abe86361ba0f8d6e919a">

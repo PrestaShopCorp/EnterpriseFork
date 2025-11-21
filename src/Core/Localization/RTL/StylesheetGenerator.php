@@ -228,7 +228,5 @@ class StylesheetGenerator
         if (false === file_put_contents($rtlFilePath, $content)) {
             throw new GenerationException(sprintf('Unable to write file to: %s', $rtlFilePath));
         }
-
-        @chmod($rtlFilePath, FileSystem::DEFAULT_MODE_FILE);
     }
 }

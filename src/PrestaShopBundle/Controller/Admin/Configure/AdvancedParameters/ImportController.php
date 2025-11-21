@@ -393,7 +393,7 @@ class ImportController extends FrameworkBundleAdminController
             $this->addFlash(
                 'warning',
                 $this->trans(
-                    'The import directory must be writable (CHMOD 755 / 777).',
+                    'The import directory must be writable (CHMOD 775 / 777).',
                     'Admin.Advparameters.Notification'
                 )
             );

@@ -46,8 +46,8 @@ class UrlFileCheckerTest extends TestCase
         vfsStream::newFile('not_writable_files/.htaccess', 0400)->at($this->root);
         vfsStream::newFile('not_writable_files/robots.txt', 0400)->at($this->root);
 
-        vfsStream::newFile('writable_files/.htaccess', 0644)->at($this->root);
-        vfsStream::newFile('writable_files/robots.txt', 0644)->at($this->root);
+        vfsStream::newFile('writable_files/.htaccess', 0664)->at($this->root);
+        vfsStream::newFile('writable_files/robots.txt', 0664)->at($this->root);
     }
 
     public function testIsValidImplementation()
